@@ -1,0 +1,98 @@
+/* CSS is how you can add style to your website, such as colors, fonts, and positioning of your
+   HTML content. To learn how to do something, just try searching Google for questions like
+   "how to change link color." */
+
+body {
+  background-color: #fbf1c7;
+  color: black;
+  font-family: Verdana;
+}
+
+/* Gruvbox-inspired navbar styles */
+.navbar {
+  background-color: #282828;
+  padding: 0.5em 0;
+  margin-bottom: 2em;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+}
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+}
+.navbar li {
+  display: inline;
+}
+.navbar a {
+  color: #ebdbb2;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1em;
+  padding: 0.3em 0.7em;
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+.navbar a:hover, .navbar a:focus {
+  background: #458588;
+  color: #282828;
+}
+
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1em;
+  background: #ebdbb2;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(40,40,40,0.04);
+}
+
+/* Three-column layout for homepage */
+.layout-3col {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 700px) 1fr;
+  gap: 1rem;
+  align-items: start;
+  max-width: 1200px;
+  margin: 1rem auto;
+  padding: 0 1rem;
+}
+
+.sidebox {
+  background: #ebdbb2;
+  color: #3c3836;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(40,40,40,0.04);
+  padding: 0.75rem 1rem;
+}
+.sidebox h2 {
+  margin-top: 0.2rem;
+  font-size: 1.1rem;
+}
+.sidebox ul {
+  margin: 0.5rem 0 0 1rem;
+}
+.sidebox a {
+  color: #076678;
+  text-decoration: none;
+}
+.sidebox a:hover {
+  text-decoration: underline;
+}
+
+/* Keep central box style but make it fit the grid column */
+.mainbox {
+  max-width: 700px;
+}
+
+/* Responsive: stack columns on smaller screens */
+@media (max-width: 960px) {
+  .layout-3col {
+    grid-template-columns: 1fr;
+  }
+  .mainbox {
+    max-width: 100%;
+  }
+}
